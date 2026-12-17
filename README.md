@@ -15,7 +15,7 @@ Terra este un prototip de aplicație desktop pentru gestionarea ofertelor turist
 - Git/GitHub – gestionarea versiunilor.
 
 ## Prototip
-[Accesează prototipul Figma](LINK_FIGMA)
+[Accesează prototipul Figma](https://www.figma.com/design/v1HOBpohW6mVm28hlxSRwy/Untitled?node-id=0-1&t=rzTTk635BLt2p6jj-1)
 
 ## Autor
 Popa Răzvan – CEITI
